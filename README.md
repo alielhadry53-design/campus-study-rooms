@@ -12,5 +12,10 @@ University students often struggle to find an available study room. Rooms get cr
 - Library staff can view and manage all bookings
 
 ## Target Users
+- University students who need a quiet place to study
+- Library staff who manage the study rooms
 
 ## Benefits
+- Saves time: students can see available rooms and book from their phones
+- Reduces double bookings and crowding
+- Helps staff see which rooms are used the most
